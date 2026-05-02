@@ -9,7 +9,7 @@ function   App() {
   const initialStudents = [
     {id:1,name:"Aman",score:78},
     {id:2,name:"Alex",score:58},
-    {id:3,name:"Joy",score:39}
+    {id:3,name:"Joy" ,score:39}
   ]
 
   const [students,setStudents] = useState(initialStudents)

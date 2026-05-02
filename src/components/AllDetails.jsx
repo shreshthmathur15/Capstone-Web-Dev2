@@ -26,7 +26,7 @@ function AllDetails({students,updateScore}) {
       <table className="w-full border border-[#256594] border-collapse">
   <thead>
     <tr className="text-[#256594]">
-      <th className="text-left p-3 border-b border-[#256594]">Name</th>
+      <th className="text-left p-3 border-b border-[#256594] ">Name</th>
       <th className="text-left p-3 border-b border-[#256594]">Score</th>
       <th className="text-left p-3 border-b border-[#256594]">Status</th>
       <th className="text-left p-3 border-b border-[#256594]">Update</th>
