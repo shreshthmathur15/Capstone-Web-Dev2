@@ -4,7 +4,7 @@ import AddStudent from './components/AddStudent'
 import StudentsSummary from './components/StudentsSummary'
 import AllDetails from './components/AllDetails'
 
-function App() {
+function   App() {
 
   const initialStudents = [
     {id:1,name:"Aman",score:78},

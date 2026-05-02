@@ -1,1 +1,12 @@
 @import 'tailwindcss';
+
+body {
+  background: linear-gradient(135deg, #1c0808, #1b0707, #000000) !important;
+  color: #f3f4f6;
+  min-height: 100vh;
+}
+
+.bg-gray-900,
+.bg-gray-800 {
+  background: linear-gradient(135deg, #360d0d, #1c0909, #340f0f) !important;
+}
